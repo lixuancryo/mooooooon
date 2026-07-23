@@ -2,7 +2,7 @@
 
 一个用于《戴森球计划》的宇宙生成 Mod，让卫星在默认生成中也可以拥有自己的卫星，并继续形成更深层级的卫星系统。
 
-本mod依赖于 DSPAddPlanet-moon^2-patch。创建新宇宙时，普通行星、卫星以及更深层的卫星都有机会成为其它天体的宿主；气态巨星也可能作为卫星出现。
+本mod依赖于 DSPAddPlanet_moooooon_patch。创建新宇宙时，普通行星、卫星以及更深层的卫星都有机会成为其它天体的宿主；气态巨星也可能作为卫星出现。
 
 ## 主要功能
 
@@ -41,7 +41,7 @@
 需要以下前置 Mod：
 
 - BepInEx 5
-- [DSPAddPlanet-moon^2-patch](https://github.com/lixuancryo/DSPAddPlanet_moon2_patch) 3.0.14 或更高版本
+- [DSPAddPlanet_moooooon_patch](https://github.com/lixuancryo/DSPAddPlanet_moon2_patch) 3.0.15 或更高版本
 
 可以将发布 ZIP 作为本地 Mod 导入 r2modman / Thunderstore Mod Manager，也可以把 `DSPNestedMoons.dll` 放入当前配置的 `BepInEx/plugins/DSPNestedMoons/` 目录。
 
@@ -51,8 +51,8 @@
 
 - 只影响新生成的宇宙，不会重新编排现有存档中的天体。
 - DSPAddPlanet XML 配置会在默认生成之后继续应用，可以覆盖或扩展默认结果。
-- 依赖 DSPAddPlanet-moon^2-patch 提供递归位置更新、非标准行星半径和相关界面兼容。
-- GalacticScale 与 DSPAddPlanet-moon^2-patch 互斥，因此本 Mod 不能与 GalacticScale 同时启用。
+- 依赖 DSPAddPlanet_moooooon_patch 提供递归位置更新、非标准行星半径和相关界面兼容。
+- GalacticScale 与 DSPAddPlanet_moooooon_patch 互斥，因此本 Mod 不能与 GalacticScale 同时启用。
 
 ---
 
@@ -75,6 +75,6 @@ No DSPAddPlanet XML configuration is required. Enable the mod and create a new u
 ### Requirements
 
 - BepInEx 5
-- [DSPAddPlanet-moon^2-patch](https://github.com/lixuancryo/DSPAddPlanet_moon2_patch) 3.0.14 or newer
+- [DSPAddPlanet_moooooon_patch](https://github.com/lixuancryo/DSPAddPlanet_moon2_patch) 3.0.15 or newer
 
 Only newly generated universes are affected. GalacticScale is not compatible because it conflicts with the required DSPAddPlanet fork.

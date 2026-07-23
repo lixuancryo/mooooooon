@@ -1,10 +1,10 @@
 {
   "name": "mooooooon",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/lixuancryo/mooooooon",
   "description": "Natural recursive moons in default universe generation, with depth-scaled probabilities, radii, and protected sibling orbits. 默认宇宙生成多层嵌套卫星。",
   "dependencies": [
     "xiaoye97-BepInEx-5.4.17",
-    "Zincon-DSPAddPlanet-moon^2-patch-3.0.14"
+    "Zincon-DSPAddPlanet_moooooon_patch-3.0.15"
   ]
 }

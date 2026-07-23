@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Updated the required r2modman dependency identifier to `Zincon-DSPAddPlanet_moooooon_patch-3.0.15`.
+- Raised the in-game minimum DSPAddPlanet dependency version to 3.0.15.
+
 ## 1.0.1
 
 - Renamed the public Mod and package to `mooooooon`.

@@ -13,9 +13,9 @@ namespace DSPNestedMoons
     {
         public const string PluginGuid = "Zincon.DSPNestedMoons";
         public const string PluginName = "mooooooon";
-        public const string PluginVersion = "1.0.1";
+        public const string PluginVersion = "1.0.2";
         public const string DspAddPlanetGuid = "Zincon.DSPAddPlanetMoon2Patch";
-        public const string DspAddPlanetMinimumVersion = "3.0.14";
+        public const string DspAddPlanetMinimumVersion = "3.0.15";
 
         private Harmony harmony;
 
